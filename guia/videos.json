@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "03fdyLfA5LQ",
+   "tipo": "short",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Peça à IA um site que dá vontade de mexer: INEMA Motion Lab #shorts",
+   "data": "2026-12-30",
+   "canal": "",
+   "fonte": "manual"
+  },
+  {
    "id": "tCEHUUYysvo",
    "tipo": "explicativo",
    "formato": "16:9",
@@ -9,7 +19,7 @@
    "titulo": "INEMA Motion Lab: peça à IA um site que reage a quem visita",
    "data": "2026-12-28",
    "canal": "",
-   "fonte": "auto"
+   "fonte": "manual"
   }
  ]
 }
